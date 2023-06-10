@@ -57,3 +57,26 @@ This is file here is `overrides/armor/gold_layer_1.json` which predicate the nam
 }
 ```
 Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg by bangetto
+
+
+## Painting Preview
+**Same id, but different NBT thingy!**
+
+This is `overrides/item/painting.json`, here we check the NBT data of the painting to predicate which painting it is. If you want to do NBT based predictions I recommend using a mod like [NBTtooltips](https://modrinth.com/mod/nbttooltips), but you can make really cool packs considering that a lot of Items in Minecraft are almost the same just with a diferent NBT data.
+```json
+{
+    "overrides": [
+        {
+            "predicate": {
+                "nbt": {
+                    "EntityTag": {
+                      "variant": "minecraft:burning_skull"
+                    }
+                  }
+            },
+            "model": "item/paint/burning_skull"
+        }
+  ]
+}
+```
+Example is from [What Painting I'm Looking At?](https://modrinth.com/resourcepack/what-painting-im-looking-at) by bangetto
