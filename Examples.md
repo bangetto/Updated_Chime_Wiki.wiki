@@ -2,7 +2,7 @@ Predicates can be in two places, in the *model file* or in the `assets/minecraft
 
 
 ## La Baguette
-**This file is the `overrides/item/bread`, and replaces the bread model with the `la_baguette` model when it named *La Baguette*.**
+**This file is the `overrides/item/bread.json`, and replaces the bread model with the `la_baguette` model when it named *La Baguette*.**
 
 The `overrides` is the start of file, in it is the `predicates` which basically are the conditions, in this case the `name` is that, if the `predicate` is true than it will applies the `example:la_baguette` model from the `model` tag.
 ```json
@@ -17,7 +17,7 @@ The `overrides` is the start of file, in it is the `predicates` which basically 
     ]
 }
 ```
-Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg
+Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg by bangetto
 
 
 
@@ -37,4 +37,23 @@ If the `name` uses regex formatting at the start and end of it has to be an `/` 
 ]
 }
 ```
-Example is from [Variant Armory](https://modrinth.com/resourcepack/variantarmory)
+Example is from [Variant Armory](https://modrinth.com/resourcepack/variantarmory) by WordSalad & bangetto
+
+
+## Crown
+**You can override armor too!**
+
+This is file here is `overrides/armor/gold_layer_1.json` which predicate the name, and it's important to remember that armor is on 2 separate layers. 1 for the helmet and chest plate and 2 for the leggings and boots.
+```json
+{
+    "overrides": [
+        {
+            "predicate": {
+                "name": "Crown"
+            },
+            "texture": "easteregg:textures/crown-layer"
+        }
+    ]
+}
+```
+Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg by bangetto
