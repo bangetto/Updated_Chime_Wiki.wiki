@@ -1,9 +1,9 @@
-Predicates can be in two places, in the *model file* or in the `assets/minecraft/overrides` folder, but in most cases it's recommended to use. Item predicates goes to `.../item/<item_id.json>` and armor goes to `.../armor/<armormaterial_layer.json>`. Now let's look at some examples!
+Predicates can be in two places, in the *model file* or in the `assets/minecraft/overrides` folder, but in most cases it's recommended to use the second one, mainly for better organization and because that it makes your pack more compatible with other packs. Item predicates goes to `.../item/<item_id.json>` and armor goes to `.../armor/<armormaterial_layer.json>`. Now let's look at some examples!
 
-***
 
-### La Baguette
-**This file is the `overrides/item/bread`, and replaces the bread model with the `la_baguette` model when it named *La Baguette*.**<br>
+## La Baguette
+**This file is the `overrides/item/bread`, and replaces the bread model with the `la_baguette` model when it named *La Baguette*.**
+
 The `overrides` is the start of file, in it is the `predicates` which basically are the conditions, in this case the `name` is that, if the `predicate` is true than it will applies the `example:la_baguette` model from the `model` tag.
 ```json
 {
@@ -18,3 +18,11 @@ The `overrides` is the start of file, in it is the `predicates` which basically 
 }
 ```
 Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg
+
+
+
+## BroadSword
+```json
+
+```
+Example is from [Variant Armory](https://modrinth.com/resourcepack/variantarmory)
