@@ -62,7 +62,7 @@ Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwar
 ## Painting Preview
 **Same id, but different NBT thingy!**
 
-This is `overrides/item/painting.json`, here we check the NBT data of the painting to predicate which painting it is. If you want to do NBT based predictions I recommend using a mod like [NBTtooltips](https://modrinth.com/mod/nbttooltips), but you can make really cool packs considering that a lot of Items in Minecraft are almost the same just with a diferent NBT data.
+This is `overrides/item/painting.json`, here we check the NBT data of the painting to predicate which painting it is. If you want to do NBT based predictions I recommend using a mod like [NBT Tooltip](https://modrinth.com/mod/nbttooltip), but you can make really cool packs considering that a lot of Items in Minecraft are almost the same just with a diferent NBT data.
 ```json
 {
     "overrides": [
