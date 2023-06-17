@@ -59,6 +59,25 @@ This is file here is `overrides/armor/gold_layer_1.json` which predicate the nam
 Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg by bangetto
 
 
+## Arrow Quiver
+**You can also detect the count of the items**
+
+In this example if there's 16 or more arrows in one stack than it gone a change the model to the `minecraft:item/arrow_quiver`
+```json
+{
+  "overrides": [
+    {
+      "predicate": {
+        "count": ">=16"
+      },
+      "model": "minecraft:item/arrow_quiver"
+    }
+  ]
+}
+```
+Example is from [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweaks) by StardustSys
+
+
 ## Painting Preview
 **Same id, but different NBT thingy!**
 
