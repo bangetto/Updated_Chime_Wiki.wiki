@@ -98,7 +98,7 @@ This is `overrides/item/painting.json`, here we check the NBT data of the painti
   ]
 }
 ```
-Example is from [What Painting I'm Looking At?](https://modrinth.com/resourcepack/what-painting-im-looking-at) by bangetto
+Example is a part of [What Painting I'm Looking At?](https://modrinth.com/resourcepack/what-painting-im-looking-at) by bangetto
 
 
 ## Longbow
