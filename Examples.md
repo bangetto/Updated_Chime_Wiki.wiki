@@ -21,7 +21,7 @@ Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwar
 
 
 
-## BroadSword
+## Broadsword
 **Names also can have regex like formatting.**
 
 If the `name` uses regex formatting at the start and end of it has to be an `/` symbol, if you want to use something like `/.../i` [which means that the text can be upper and lowercase too] you can do it like `/(?i).../`. Here we also have an `(.)*` starting and ending which means that words can be put around it.
