@@ -78,47 +78,46 @@ In this example if there's 16 or more arrows in one stack than it gone a change 
 Example is from [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweaks) by Stardust
 
 
-## NBT
-### Painting Previews
+# NBT
 **Same id, but different NBT thingy!**
+> ## Painting Previews
+> This is `overrides/item/painting.json`, here we check the NBT data of the painting to predicate which painting it is. If you want to do NBT based predictions I recommend using a mod like [NBT Tooltip](https://modrinth.com/mod/nbttooltip), but you can make really cool packs considering that a lot of Items in Minecraft are almost the same just with a diferent NBT data.
+> ```json
+> {
+>     "overrides": [
+>         {
+>             "predicate": {
+>                 "nbt": {
+>                     "EntityTag": {
+>                       "variant": "minecraft:burning_skull"
+>                     }
+>                   }
+>             },
+>             "model": "item/paint/burning_skull"
+>         }
+>   ]
+> }
+> ```
+> Example is a part of [What Painting I'm Looking At?](https://modrinth.com/resourcepack/what-painting-im-looking-at) by bangetto
 
-This is `overrides/item/painting.json`, here we check the NBT data of the painting to predicate which painting it is. If you want to do NBT based predictions I recommend using a mod like [NBT Tooltip](https://modrinth.com/mod/nbttooltip), but you can make really cool packs considering that a lot of Items in Minecraft are almost the same just with a diferent NBT data.
-```json
-{
-    "overrides": [
-        {
-            "predicate": {
-                "nbt": {
-                    "EntityTag": {
-                      "variant": "minecraft:burning_skull"
-                    }
-                  }
-            },
-            "model": "item/paint/burning_skull"
-        }
-  ]
-}
-```
-Example is a part of [What Painting I'm Looking At?](https://modrinth.com/resourcepack/what-painting-im-looking-at) by bangetto
 
-
-### Baby Axolotl in a Bucket
-With the NBT we can detect the axolotl age, so if we want to detect that is that a baby we can use this code.
-```json
-{
-  "overrides": [
-    {
-      "predicate": {
-        "nbt": {
-          "Age": "<0"
-          }
-        },
-      "model": "item/axolotl_bucket/axolotl_bucket_b"
-    }
-  ]
-}
-```
-Example is a simplified part of [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweaks) by Stardust
+> ## Baby Axolotl in a Bucket
+> With the NBT we can detect the axolotl age, so if we want to detect that is that a baby we can use this code.
+> ```json
+> {
+>   "overrides": [
+>     {
+>       "predicate": {
+>         "nbt": {
+>           "Age": "<0"
+>           }
+>         },
+>       "model": "item/axolotl_bucket/axolotl_bucket_b"
+>     }
+>   ]
+> }
+> ```
+> Example is a simplified part of [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweaks) by Stardust
 
 
 
