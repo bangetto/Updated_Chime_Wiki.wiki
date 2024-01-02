@@ -20,6 +20,17 @@ The `overrides` is the start of file, in it is the `predicates` which basically 
 Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg by bangetto
 
 
+> ### Explaining
+>
+> `overrides` is the opening tag. It tells Minecraft that the model can be changed.
+>
+> `predicate` contains the conditions that all have to be met for a predicate to be true.
+>
+> `name` is a condition. It detects the name of the item.
+>
+> `model` if the predicate before it is true, the item will change to that model.
+
+
 
 ## Broadsword
 **Names also can have regex like formatting.**
@@ -38,6 +49,15 @@ If the `name` uses regex formatting at the start and end of it has to be an `/` 
 }
 ```
 Example is from [Variant Armory](https://modrinth.com/resourcepack/variantarmory) by WordSalad & bangetto
+
+
+> ### Explaining
+>
+> The `/` at the start and end says to Chime that this is a regex string.
+>
+> `(?i)` means that the string is not case-sensitive, which means that even something like `BrOaDsWorD` will be detected too.
+>
+> `(.)*` indicates that there can be other words around it, so it would even detect something like `Mine Broadsword, Nobody can touch it`.
 
 
 ## Crown
