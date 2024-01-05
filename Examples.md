@@ -147,7 +147,6 @@ Example is from [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweak
 ## Longbow
 **It's a bit more difficult to add predicates for sub-models (like pullings of a bow), but let's walk trough it!**
 
-At the first predicate we specify that the `"pulling"` has to be `0` which in most programing languages is the equivalent of false, so the second prediction where we set it to `1` (aka.: true) Chime works as we want. BUT, we don't done yet, because the pulling of the bow isn't one stage, it's 3, so at the next to we also need to set the `"pull"` to `0.65` and `0.9` if we want to stick to the vanilla like bow pulling, but you can set this to different values so you can create a smoother bow animation if you want!
 ```json
 {
     "overrides": [
@@ -185,6 +184,15 @@ At the first predicate we specify that the `"pulling"` has to be `0` which in mo
 }
 ```
 Example is a simplified part of [Variant Armory](https://modrinth.com/resourcepack/variantarmory) by WordSalad & bangetto
+
+
+> ### Explanation
+>
+> `pull` mean *Is the bow being pulled [right clicked]*. `0` means `no`, and `1` is `yes`.
+>
+> Now `pulling` is how much the bow is pulled. `0` in this case means not even pulled, and `1` is the fully charged bow.
+> This example uses the vanilla numbers, but of course you can use different ones.
+
 
 
 ## Recovery Compass
