@@ -183,7 +183,7 @@ Example is from [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweak
     ]
 }
 ```
-Example is a simplified part of [Variant Armory](https://modrinth.com/resourcepack/variantarmory) by WordSalad & bangetto
+Example is simplified and a part of [Variant Armory](https://modrinth.com/resourcepack/variantarmory) by WordSalad & bangetto
 
 
 > ### Explanation
@@ -197,8 +197,6 @@ Example is a simplified part of [Variant Armory](https://modrinth.com/resourcepa
 
 ## Recovery Compass
 **The compass is bit more difficult than the bow, because it has more sub-models.**
-
-For this to work we need to specify every `angle` of the compass, at least if we want a smooth compass, we can also put one predicate per line if we want, so we doesn't have a that long file, but it's less clean and less readable.
 ```json
 {
     "overrides": [
@@ -245,4 +243,10 @@ For this to work we need to specify every `angle` of the compass, at least if we
     ]
 }
 ```
-Example is a simplified part of [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) by bangetto
+Example is simplified and a part of [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) by bangetto
+
+
+> ### Explanation
+>
+> `angle` indicates the direction the compas is pointing at.
+> This example uses the vanilla numbers, but you can make your compass less smooth if you want to.
