@@ -190,7 +190,7 @@ Example is simplified and a part of [Variant Armory](https://modrinth.com/resour
 >
 > `pull` mean *Is the bow being pulled [right clicked]*. `0` means `no`, and `1` is `yes`.
 >
-> Now `pulling` is how much the bow is pulled. `0` in this case means not even pulled, and `1` is the fully charged bow.
+> Now `pulling` is how much the bow is pulled. `0` in this case means not even pulled, and `1` is the fully charged bow.<br>
 > This example uses the vanilla numbers, but of course you can use different ones.
 
 
@@ -248,5 +248,5 @@ Example is simplified and a part of [ViaBackwards-Plus](https://modrinth.com/res
 
 > ### Explanation
 >
-> `angle` indicates the direction the compas is pointing at.
+> `angle` indicates the direction the compas is pointing at.<br>
 > This example uses the vanilla numbers, but you can make your compass less smooth if you want to.
