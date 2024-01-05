@@ -4,7 +4,6 @@ Predicates can be in two places, in the *model file* or in the `assets/minecraft
 ## La Baguette
 **This file is the `overrides/item/bread.json`, and replaces the bread model with the `la_baguette` model when it named *La Baguette*.**
 
-The `overrides` is the start of file, in it is the `predicates` which basically are the conditions, in this case the `name` is that, if the `predicate` is true than it will applies the `example:la_baguette` model from the `model` tag.
 ```json
 {
     "overrides": [
@@ -35,7 +34,6 @@ Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwar
 ## Broadsword
 **Names also can have regex like formatting.**
 
-If the `name` uses regex formatting at the start and end of it has to be an `/` symbol, if you want to use something like `/.../i` [which means that the text can be upper and lowercase too] you can do it like `/(?i).../`. Here we also have an `(.)*` starting and ending which means that words can be put around it.
 ```json
 {
 "overrides": [
