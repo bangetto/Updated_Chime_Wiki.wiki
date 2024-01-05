@@ -20,7 +20,7 @@ The `overrides` is the start of file, in it is the `predicates` which basically 
 Example is from [ViaBackwards-Plus](https://modrinth.com/resourcepack/viabackwards+) as an Easter egg by bangetto
 
 
-> ### Explaining
+> ### Explanation
 >
 > `overrides` is the opening tag. It tells Minecraft that the model can be changed.
 >
@@ -51,7 +51,7 @@ If the `name` uses regex formatting at the start and end of it has to be an `/` 
 Example is from [Variant Armory](https://modrinth.com/resourcepack/variantarmory) by WordSalad & bangetto
 
 
-> ### Explaining
+> ### Explanation
 >
 > The `/` at the start and end says to Chime that this is a regex string.
 >
