@@ -96,6 +96,11 @@ In this example if there's 16 or more arrows in one stack than it gone a change 
 Example is from [Stellar Tweaks](https://modrinth.com/resourcepack/stellar-tweaks) by Stardust
 
 
+> ### Explanation
+> The `>` looks away from the number, this is why it means more.
+
+
+
 # NBT
 **Same id, but different NBT thingy!**
 > ## Painting Previews
